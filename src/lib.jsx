@@ -178,7 +178,7 @@ export const DETAIL_FIELDS = [
   ["suitability", "Suitable for", "مناسب لـ"],
   ["precautions", "Precautions", "احتياطات"],
   ["storage", "Storage", "التخزين"],
-  ["experience", "What to expect", "ماذا تتوقعين"],
+  ["experience", "What to expect", "النتائج المتوقعة"],
   ["ingredients", "Ingredients", "المكونات"],
 ];
 
